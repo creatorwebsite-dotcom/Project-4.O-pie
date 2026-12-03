@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03 15:52:43 IST",
+  "updated_at": "2026-12-03 20:31:19 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 727,
-    "results": 225,
+    "latest_jobs": 721,
+    "results": 217,
     "admit_cards": 356,
-    "answer_keys": 79,
-    "syllabus": 187,
-    "admissions": 392
+    "answer_keys": 74,
+    "syllabus": 183,
+    "admissions": 379
   },
   "trending_top_6": [
     {
@@ -17,6 +17,15 @@
       "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
       "details": "Name Of Post : IBPS Rural Regional Bank (Gramin Bank) RRB 15th Recruitment 2026 : Office Assistant, Officer Scale I, II, III Pre Admit Card (Scale I) for 13706 Post Post Date / Update : 28 November 2026 | 08:12 PM Short Information IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
       "rushScore": 130,
+      "active": true
+    },
+    {
+      "id": "209218f594dc",
+      "title": "SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification",
+      "sub": "Latest Jobs",
+      "url": "https://ssc.gov.in",
+      "details": "Official notification for SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -52,15 +61,6 @@
       "sub": "Latest Jobs",
       "url": "https://uppbpb.gov.in",
       "details": "Official notification for Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "4bf2d371e358",
-      "title": "Gujarat Police announces direct recruitment for 12,993 posts: 12,752 vacancies in Lok Rakshak cadre and 241...",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Gujarat Police announces direct recruitment for 12,993 posts: 12,752 vacancies in Lok Rakshak cadre and 241.... Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
       "rushScore": 125,
       "active": true
     }

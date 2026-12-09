@@ -1,15 +1,24 @@
 {
-  "updated_at": "2026-12-09 06:57:34 IST",
+  "updated_at": "2026-12-09 18:10:34 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 608,
-    "results": 237,
-    "admit_cards": 338,
-    "answer_keys": 109,
-    "syllabus": 176,
-    "admissions": 345
+    "latest_jobs": 613,
+    "results": 251,
+    "admit_cards": 343,
+    "answer_keys": 112,
+    "syllabus": 181,
+    "admissions": 353
   },
   "trending_top_6": [
+    {
+      "id": "e4ffa7c123ad",
+      "title": "Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse",
+      "sub": "Latest Jobs",
+      "url": "https://uppbpb.gov.in",
+      "details": "Official notification for Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
     {
       "id": "1250bf54c742",
       "title": "MP to recruit for 27,943 posts next year: Teacher recruitment exam in April, 7K constable posts to be fille...",
@@ -52,15 +61,6 @@
       "sub": "Latest Jobs",
       "url": "https://uppbpb.gov.in",
       "details": "Official notification for Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "f62232a5a7fa",
-      "title": "Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
       "rushScore": 125,
       "active": true
     }

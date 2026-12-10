@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10 11:26:02 IST",
+  "updated_at": "2026-12-10 20:49:21 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 610,
-    "results": 253,
-    "admit_cards": 352,
-    "answer_keys": 122,
-    "syllabus": 181,
-    "admissions": 344
+    "latest_jobs": 601,
+    "results": 261,
+    "admit_cards": 357,
+    "answer_keys": 127,
+    "syllabus": 170,
+    "admissions": 330
   },
   "trending_top_6": [
     {
@@ -56,12 +56,12 @@
       "active": true
     },
     {
-      "id": "f79bf1cb4cc6",
-      "title": "Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
-      "rushScore": 125,
+      "id": "13c96fb71cc9",
+      "title": "RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details",
+      "sub": "Result",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 123,
       "active": true
     }
   ],

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11 02:47:31 IST",
+  "updated_at": "2026-12-11 07:11:56 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 594,
+    "latest_jobs": 582,
     "results": 272,
-    "admit_cards": 362,
-    "answer_keys": 127,
+    "admit_cards": 357,
+    "answer_keys": 128,
     "syllabus": 167,
-    "admissions": 324
+    "admissions": 323
   },
   "trending_top_6": [
     {
@@ -47,20 +47,20 @@
       "active": true
     },
     {
-      "id": "a427bc919bcf",
-      "title": "UPPSC Pre 2026 Exam City Details",
-      "sub": "Date Extended",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-      "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 26 November 2026 | 05:49 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
       "id": "13c96fb71cc9",
       "title": "RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details",
       "sub": "Result",
       "url": "https://indianrailways.gov.in",
       "details": "Official notification for RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 123,
+      "active": true
+    },
+    {
+      "id": "fa0c35ccbbaf",
+      "title": "UPPSC Pre 2026 Admit Card",
+      "sub": "Date Extended",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 27 November 2026 | 03:00 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
       "rushScore": 123,
       "active": true
     }
